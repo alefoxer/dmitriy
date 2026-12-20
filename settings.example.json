@@ -1,0 +1,13 @@
+{
+  "events": "data/eve.jsonl",
+  "output": "result",
+  "log": "audit.log",
+  "min_receivers": 3,
+  "min_cvss": 7,
+  "levels": [20, 45, 70],
+  "cvss": {"CVE-2021-44228": 10.0, "CVE-2023-44487": 7.5},
+  "vt_key": "",
+  "timeout": 8,
+  "telegram_token": "",
+  "chat_id": ""
+}

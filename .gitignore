@@ -1,0 +1,8 @@
+settings.json
+.env*
+*.log
+__pycache__/
+.venv/
+.ruff_cache/
+.DS_Store
+local/
